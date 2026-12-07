@@ -1,0 +1,9 @@
+# 이 범위에서 테스트됨. 실제로 쓴 정확한 버전은 실행할 때마다 output/run_manifest.json 에 기록됩니다.
+pandas>=2.2,<4
+numpy>=1.26,<3
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+pyyaml>=6.0,<7
+pytest>=8,<10
+yfinance>=0.2.40   # --source yfinance 로 최신 데이터를 받을 때만 필요
